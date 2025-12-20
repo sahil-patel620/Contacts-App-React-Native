@@ -11,6 +11,7 @@ import Home from './screens/Home';
 import Chat from './screens/Chat';
 import ContactDetails from './screens/ContactDetails';
 import UpdateContact from './screens/UpdateContact';
+import LandingScreen from './screens/LandingScreen';
 
 
 const Stack = createNativeStackNavigator();
@@ -18,7 +19,8 @@ const Stack = createNativeStackNavigator();
 const App = () => {
   return (
     <NavigationContainer>
-      <Stack.Navigator screenOptions={{headerShown:false}} initialRouteName='login'>
+      <Stack.Navigator screenOptions={{headerShown:false}} initialRouteName='landingScreen'>
+        <Stack.Screen name='landingScreen' component={LandingScreen}/>
         <Stack.Screen name='login' component={Login}/>
         <Stack.Screen name='signup' component={SignUp}/>
         <Stack.Screen name='home' component={Home}/>
